@@ -27,9 +27,12 @@
 point for browser setup, managed profiles, automation, verification, extension
 installation, screenshots, and remote control.
 
-This repository publishes standalone `clawctl` release binaries. Browser
-runtime artifacts are published separately by the main Clawbrowser release
-pipeline and are installed or updated by `clawctl` when needed.
+## What this repo is
+
+This repository publishes the standalone `clawctl` release binaries. It does
+not publish the Clawbrowser browser/runtime payloads themselves; those artifacts
+come from the main [`clawbrowser/clawbrowser`](https://github.com/clawbrowser/clawbrowser)
+release pipeline and are installed or updated by `clawctl` when needed.
 
 ## Releases
 
@@ -43,11 +46,3 @@ Standalone archives are published for Linux, macOS, and Windows:
 - `clawctl-linux-arm64.tar.gz`
 - `clawctl-macos-arm64.tar.gz`
 - `clawctl-win-amd64.zip`
-
-## Links
-
-- Website: https://clawbrowser.ai
-- Documentation: https://clawbrowser.ai/docs/
-- Main Clawbrowser repo: https://github.com/clawbrowser/clawbrowser
-- Discord: https://discord.gg/J7cFpYFXJ8
-- Releases: https://github.com/clawbrowser/clawctl/releases
